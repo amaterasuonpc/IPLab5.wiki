@@ -1,1 +1,1 @@
-All rights reserved to Yellow 3000 Team - A4 FII UAIC Iasi Romania Europa Terra
+All rights reserved to Yellow 3000 Team - A4 FII, UAIC, Iasi, Romania, Europa, Terra, Milky Way
