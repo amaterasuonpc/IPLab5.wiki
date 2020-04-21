@@ -255,3 +255,14 @@ Posts text
     ]
 }
 ```
+
+
+# Error handling
+
+In case any of the previous APIs fail, an JSON with the following format will be received
+```
+{
+    "MESSAGE": "Failure",
+    "ERROR": <Error message>
+}
+```
