@@ -188,9 +188,7 @@ Post a message and attaches a url. (adds a thumbnail of the website in URL)
 ```
 {
     "MESSAGE": "Success",
-    "POST_ID": [
-        112510383726603_127510862226555
-    ]
+    "POST_ID": "112510383726603_127510862226555"
 }
 ```
 
@@ -226,9 +224,7 @@ HTML example:
 ```
 {
     "MESSAGE": "Success",
-    "POST_ID": [
-        112510383726603_127510862226555
-    ]
+    "POST_ID": "112510383726603_127510862226555"
 }
 ```
 
@@ -250,9 +246,7 @@ Posts text
 ```
 {
     "MESSAGE": "Success",
-    "POST_ID": [
-        112510383726603_127510862226555
-    ]
+    "POST_ID": "112510383726603_127510862226555"
 }
 ```
 
