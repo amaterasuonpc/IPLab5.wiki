@@ -121,7 +121,7 @@ Returns a list of all pages monitored by user. Because facebook does not allow p
 ```
 {
     "COUNT": 1,
-    "PAGE IDS": [
+    "PAGE_IDS": [
         112510383726603
     ]
 }
@@ -142,7 +142,7 @@ Returns all posts IDs of the user on the first page (returned by getPages).
 ```
 {
     "COUNT": 1,
-    "POST IDS": [
+    "POST_IDS": [
         112510383726603_127510862226555
     ]
 }
@@ -164,7 +164,7 @@ Searches in all posts of the user on the first page (returned by getPages) and r
 ```
 {
     "COUNT": 1,
-    "POST IDS": [
+    "POST_IDS": [
         112510383726603_127510862226555
     ]
 }
@@ -188,7 +188,7 @@ Post a message and attaches a url. (adds a thumbnail of the website in URL)
 ```
 {
     "MESSAGE": "Success",
-    "POST ID": [
+    "POST_ID": [
         112510383726603_127510862226555
     ]
 }
@@ -226,7 +226,7 @@ HTML example:
 ```
 {
     "MESSAGE": "Success",
-    "POST ID": [
+    "POST_ID": [
         112510383726603_127510862226555
     ]
 }
@@ -250,7 +250,7 @@ Posts text
 ```
 {
     "MESSAGE": "Success",
-    "POST ID": [
+    "POST_ID": [
         112510383726603_127510862226555
     ]
 }
