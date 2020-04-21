@@ -256,6 +256,26 @@ Posts text
 }
 ```
 
+## 11. Get post text
+
+Returns the text in a given post
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. postId - the ID of the post, can be get by using getPosts
+2. fbId - ID in our database of the user
+3. do="getText"
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getText&postId=112510383726603_127510862226555&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "MESSAGE": "Aceasta nu este o parola a mea, in caz ca va intrebati"
+}
+```
 
 # Error handling
 
