@@ -1,2 +1,233 @@
-Welcome to Yellow Team github page. This is the most important team out there because we're doing facebook and flickr modules. Le't face it, who doesn't have an account on facebook or Flickr?
+Welcome to Yellow Team github page.
 
+**General endpoint:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php`
+
+# Getting access token for facebook:
+
+## 1. Login
+
+Will get the access tokens and pages for user, will store it in the database and will return to the redirect.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. userId - ID of the new registered user
+2. redirect - url to redirect after saving tokens to database
+
+**Return:**
+None
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=login&userId=69420&redirect=https%3A%2F%2Fwww.google.com%2F`
+
+## 2. Get comments
+
+Returns all the comments for a given post.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. postId - the ID of the post, can be get by using getPosts
+2. fbid- ID in our database of the user
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getComments&postId=112510383726603_127510862226555&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+    "COMMENTS": [
+        [
+            "NUME",
+            "MESAJ"
+        ]
+    ]
+}
+```
+
+
+## 3. Get likes count
+
+Returns the number of likes for a given post.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. postId - the ID of the post, can be get by using getPosts
+2. fbId - ID in our database of the user
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getLikeCount&postId=112510383726603_127510862226555&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+}
+```
+
+## 4. Get last 3 comments
+
+Returns the last 3 comments from a given post.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. postId - the ID of the post, can be get by using getPosts
+2. fbid- ID in our database of the user
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=last3comments&postId=112510383726603_119708059673502&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 3,
+    "COMMENTS": [
+        [
+            "NUME",
+            "MESAJ"
+        ],
+        [
+            "NUME",
+            "MESAJ"
+        ],
+        [
+            "NUME",
+            "MESAJ"
+        ]
+    ]
+}
+```
+
+## 5. Get pages
+
+Returns a list of all pages monitored by user. Because facebook does not allow posting in users' accounts, we post in the page with the first ID here.
+
+**Method**: `GET`
+
+**Parameters**:
+1. fbid - ID in our database of the user
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPages&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+    "PAGE IDS": [
+        112510383726603
+    ]
+}
+```
+
+## 6. Get Posts
+Returns all posts IDs of the user on the first page (returned by getPages).
+
+**Method**: `GET`
+
+**Parameters**:
+1. fbid - ID in our database of the user
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPostsArray&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+    "POST IDS": [
+        112510383726603_127510862226555
+    ]
+}
+```
+
+## 7. Get best post
+
+Searches in all posts of the user on the first page (returned by getPages) and returns the ID of the post with the most likes
+
+**Method**: `GET`
+
+**Parameters**:
+1. fbid - ID in our database of the user
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getBestPost&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+    "POST IDS": [
+        112510383726603_127510862226555
+    ]
+}
+```
+
+## 8. Post URL
+
+Post a message and attaches a url. (adds a thumbnail of the website in URL)
+
+**Method**: `GET`
+
+**Parameters**:
+1. fbid - ID in our database of the user
+2. url - the url to be attached
+3. message - the message of the post
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostUrl&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DtHi-JeRSEMo&mesaj=This+sounds+a+lot+like+I%27m+blue&fbid=69420&submit=Url`
+
+**Return:** JSON like:
+```
+{
+    "MESSAGE": "Success",
+    "POST ID": [
+        112510383726603_127510862226555
+    ]
+}
+```
+
+## 9. Post image
+
+Post text and attaches an image
+
+**Method**: `GET`
+
+**Parameters**:
+1. fbid - ID in our database of the user
+2. image - the url of the photo
+3. message - the message of the post
+
+**Example:** ??
+
+**Return:** JSON like:
+```
+{
+    "MESSAGE": "Success",
+    "POST ID": [
+        112510383726603_127510862226555
+    ]
+}
+```
+
+## 10. Post message
+
+Posts text
+
+
+**Method**: `GET`
+
+**Parameters**:
+1. fbid - ID in our database of the user
+2. messenger - the message of the post
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostMessage&messenger=Proba+1%2C+2%2C+3%2C+4%2C+5%2C+6&fbid=69420&submit=Message`
+
+**Return:** JSON like:
+```
+{
+    "MESSAGE": "Success",
+    "POST ID": [
+        112510383726603_127510862226555
+    ]
+}
+```
