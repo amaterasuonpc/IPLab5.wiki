@@ -14,6 +14,7 @@ Will get the access tokens and pages for user, will store it in the database and
 **Parameters**:
 1. userId - ID of the new registered user
 2. redirect - url to redirect after saving tokens to database
+3. do="login"
 
 **Return:**
 None
@@ -30,6 +31,7 @@ Returns all the comments for a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. fbid- ID in our database of the user
+3. do="getComments"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getComments&postId=112510383726603_127510862226555&fbid=69420`
 
@@ -57,6 +59,7 @@ Returns the number of likes for a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. fbId - ID in our database of the user
+3. do="getLikeCount"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getLikeCount&postId=112510383726603_127510862226555&fbid=69420`
 
@@ -77,6 +80,7 @@ Returns the last 3 comments from a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. fbid- ID in our database of the user
+3. do="last3comments"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=last3comments&postId=112510383726603_119708059673502&fbid=69420`
 
@@ -109,6 +113,7 @@ Returns a list of all pages monitored by user. Because facebook does not allow p
 
 **Parameters**:
 1. fbid - ID in our database of the user
+2. do="getPages"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPages&fbid=69420`
 
@@ -129,6 +134,7 @@ Returns all posts IDs of the user on the first page (returned by getPages).
 
 **Parameters**:
 1. fbid - ID in our database of the user
+2. do="getPostsArray"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPostsArray&fbid=69420`
 
@@ -150,6 +156,7 @@ Searches in all posts of the user on the first page (returned by getPages) and r
 
 **Parameters**:
 1. fbid - ID in our database of the user
+2. do="getBestPost"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getBestPost&fbid=69420`
 
@@ -173,6 +180,7 @@ Post a message and attaches a url. (adds a thumbnail of the website in URL)
 1. fbid - ID in our database of the user
 2. url - the url to be attached
 3. message - the message of the post
+4. do="PostUrl"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostUrl&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DtHi-JeRSEMo&mesaj=This+sounds+a+lot+like+I%27m+blue&fbid=69420&submit=Url`
 
@@ -196,6 +204,7 @@ Post text and attaches an image
 1. fbid - ID in our database of the user
 2. image - the url of the photo
 3. message - the message of the post
+4. do="PostImage"
 
 **Example:** ??
 
@@ -219,6 +228,7 @@ Posts text
 **Parameters**:
 1. fbid - ID in our database of the user
 2. messenger - the message of the post
+3. do="PostMessage"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostMessage&messenger=Proba+1%2C+2%2C+3%2C+4%2C+5%2C+6&fbid=69420&submit=Message`
 
