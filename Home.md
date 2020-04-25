@@ -194,21 +194,9 @@ Post a message and attaches a url. (adds a thumbnail of the website in URL)
 
 ## 9. Post image
 
-Post text and attaches an image
+Post text and attaches an image from a given url
 
 HTML example:
-
-```
-<form action="https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php" method="GET">
-    <select id="do" name="do">
-        <option value="PostImage">Post Image</option>
-        mesaj:<input type="text" name="mesaj"><br>
-        Image Name:<input type="file" name="image"><br>
-        <label>FB ID:</label><br>
-        <input type="text" name="fbid" /><br>
-        <input type="submit" name="submit" value="Image"><br>
-</form>
-```
 
 **Method**: `GET`
 
@@ -218,7 +206,7 @@ HTML example:
 3. message - the message of the post
 4. do="PostImage"
 
-**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostImage&image=.%2FCameon.jpeg&mesaj=just+the+best&fbid=69420&submit=Image`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostImage&image=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2Fgeeksforgeeks-6-1.png&mesaj=test+test+test+test&fbid=69420&submit=Image`
 
 **Return:** JSON like:
 ```
