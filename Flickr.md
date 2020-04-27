@@ -20,7 +20,7 @@ None
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=login&userId=6942069&redirect=https%3A%2F%2Fwww.google.com%2F`
 
 ## 2. Get Posts
-Returns IDs of all user posts
+Returns IDs of all user's posts
 
 **Method**: `GET`
 
