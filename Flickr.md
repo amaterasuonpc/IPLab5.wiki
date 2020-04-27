@@ -122,7 +122,7 @@ Returns the number of views for a given post.
 **Return:** JSON like:
 ```
 {
-    "COUNT": 1,
+    "COUNT": 1
 }
 ```
 
