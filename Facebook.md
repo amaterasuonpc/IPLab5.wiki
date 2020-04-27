@@ -194,8 +194,6 @@ Post a message and attaches a url. (adds a thumbnail of the website in URL)
 
 Post text and attaches an image from a given url
 
-HTML example:
-
 **Method**: `GET`
 
 **Parameters**:
