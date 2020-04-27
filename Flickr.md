@@ -161,7 +161,7 @@ Returns the last 3 comments from a given post.
 }
 ```
 
-## 9. Post image
+## 8. Post image
 
 Post text and attaches an image from a given url
 
@@ -182,3 +182,6 @@ Post text and attaches an image from a given url
     "POST_ID": "112510383726603_127510862226555"
 }
 ```
+# Error handling
+
+There shall be no errors
