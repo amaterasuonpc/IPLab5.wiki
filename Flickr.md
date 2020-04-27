@@ -161,3 +161,24 @@ Returns the last 3 comments from a given post.
 }
 ```
 
+## 9. Post image
+
+Post text and attaches an image from a given url
+
+**Method**: `GET`
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. image - the url of the photo
+3. message - the message of the post
+4. do="PostImage"
+
+**Example:** `Not ready yet :( `
+
+**Return:** JSON like:
+```
+{
+    "MESSAGE": "Success",
+    "POST_ID": "112510383726603_127510862226555"
+}
+```
