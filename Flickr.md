@@ -117,7 +117,7 @@ Returns the number of views for a given post.
 2. userid - ID in our database of the user
 3. do="getLikeCount"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getViewCount&postId=49765475798&userid=69420`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getFaveCount&postId=49765475798&userid=69420`
 
 **Return:** JSON like:
 ```
