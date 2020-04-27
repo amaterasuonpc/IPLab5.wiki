@@ -70,7 +70,7 @@ Returns the username of the userid
 1. userid - ID in our database of the user
 2. do="getAccountName"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getBestPost&userid=69420`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAccountName&userid=69420`
 
 **Return:** JSON like:
 ```
