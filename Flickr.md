@@ -1,1 +1,163 @@
 Hello world!
+
+**General endpoint:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php`
+
+## 1. Login
+
+Will get the access tokens and pages for user, will store it in the database and will return to the redirect.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. userId - ID of the new registered user !Atentie la case
+2. redirect - url to redirect after saving tokens to database
+3. do="login"
+
+**Return:**
+None
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=login&userId=6942069&redirect=https%3A%2F%2Fwww.google.com%2F`
+
+## 2. Get Posts
+Returns IDs of all user posts
+
+**Method**: `GET`
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. do="getPostsArray"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getPhotosArray&userid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+    "POST_IDS": [
+        112510383726603_127510862226555
+    ]
+}
+```
+
+## 3. Get best post
+Searches in all posts of the user and returns the ID of the post with the most faves
+
+**Method**: `GET`
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. do="getBestPost"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getBestPost&userid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+    "POST_IDS": [
+        112510383726603_127510862226555
+    ]
+}
+```
+
+## 4. Get username
+Returns the username of the userid
+
+**Method**: `GET`
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. do="getAccountName"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getBestPost&userid=69420`
+
+**Return:** JSON like:
+```
+{
+    "FULLNAME": "Stefan Dobrica",
+}
+```
+
+## 5. Get comments
+
+Returns all the comments for a given post.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. postId - the ID of the post, can be get by using getPosts
+2. userid - ID in our database of the user
+3. do="getComments"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getComments&postId=49765475798&userid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+    "COMMENTS": [
+        [
+            "NUME",
+            "MESAJ"
+        ]
+    ]
+}
+```
+
+## 6. Get faves count
+Returns the number of views for a given post.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. postId - the ID of the post, can be get by using getPosts
+2. userid - ID in our database of the user
+3. do="getLikeCount"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getViewCount&postId=49765475798&userid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 1,
+}
+```
+
+## 7. Get last 3 comments
+
+Returns the last 3 comments from a given post.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. postId - the ID of the post, can be get by using getPosts
+2. userid - ID in our database of the user
+3. do="last3comments"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=last3comments&postId=49765475798&userid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT": 3,
+    "COMMENTS": [
+        [
+            "NUME",
+            "MESAJ"
+        ],
+        [
+            "NUME",
+            "MESAJ"
+        ],
+        [
+            "NUME",
+            "MESAJ"
+        ]
+    ]
+}
+```
+
