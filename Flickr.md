@@ -54,10 +54,8 @@ Searches in all posts of the user and returns the ID of the post with the most f
 **Return:** JSON like:
 ```
 {
-    "COUNT": 1,
-    "POST_IDS": [
-        112510383726603_127510862226555
-    ]
+    "POST_ID":"49773772083",
+    "FAVES":"3"
 }
 ```
 
