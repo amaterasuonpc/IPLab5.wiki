@@ -94,12 +94,18 @@ Returns all the comments for a given post.
 **Return:** JSON like:
 ```
 {
-    "COUNT": 1,
+    "COUNT": 2,
     "COMMENTS": [
-        [
-            "NUME",
-            "MESAJ"
-        ]
+        {
+            "AUTHOR":"Stefan Stafie,
+            "AUTHORID":"188229055@N08"
+            "COMMENT":"S-au facut frunzele verzi"
+        },
+        {
+            "AUTHOR":"Stefan Dobrica"
+            "AUTHORID":"187819401@N07"
+            "COMMENT":"nici nu mai am ce sa spun, domnul Stafie le-a spus pe toate deja"
+        }
     ]
 }
 ```
