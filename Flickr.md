@@ -177,4 +177,10 @@ Post text and attaches an image from a given url
 ```
 # Error handling
 
-There shall be no errors
+There shall be no errors. But if there are, they are returned in a JSON like:
+```
+{
+    "MESSAGE": "Failure",
+    "ERROR": <Error message>
+}
+```
