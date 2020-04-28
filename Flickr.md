@@ -146,23 +146,12 @@ Returns the last 3 comments from a given post.
 
 **Return:** JSON like:
 ```
-{
-    "COUNT": 3,
-    "COMMENTS": [
-        [
-            "NUME",
-            "MESAJ"
-        ],
-        [
-            "NUME",
-            "MESAJ"
-        ],
-        [
-            "NUME",
-            "MESAJ"
-        ]
-    ]
-}
+[
+{"AUTHOR":"Catalin Stefanica","AUTHORID":"187936600@N06","COMMENT":"Cred ca am intarziat"},
+{"AUTHOR":"Stefan Dobrica","AUTHORID":"187819401@N07","COMMENT":"nici nu mai am ce sa spun, domnul Stafie le-a spus pe toate deja"},
+{"AUTHOR":"Stefan Dobrica","AUTHORID":"187819401@N07","COMMENT":"[https:\/\/www.flickr.com\/photos\/188229055@N08] cat adevar, domnule Stafie, cat adevar."}
+]
+
 ```
 
 ## 8. Post image
