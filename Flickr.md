@@ -26,7 +26,7 @@ Returns IDs of all user's posts
 
 **Parameters**:
 1. userid - ID in our database of the user
-2. do="getPostsArray"
+2. do="getPhotosArray"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getPhotosArray&userid=69420`
 
