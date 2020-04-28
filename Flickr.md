@@ -111,7 +111,7 @@ Returns all the comments for a given post.
 ```
 
 ## 6. Get faves count
-Returns the number of views for a given post.
+Returns the number of faves for a given post.
 
 **Method**: `GET`
 
@@ -119,14 +119,14 @@ Returns the number of views for a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. userid - ID in our database of the user
-3. do="getLikeCount"
+3. do="getFaveCount"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getFaveCount&postId=49765475798&userid=69420`
 
 **Return:** JSON like:
 ```
 {
-    "COUNT": 1
+    "FAVECOUNT": 3
 }
 ```
 
