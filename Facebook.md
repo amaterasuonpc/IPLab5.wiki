@@ -284,8 +284,8 @@ Returns the name of a given page (that belongs to user)
 2. do="getPageName"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPageName&fbid=69420`
-```
 **Return:** JSON like:
+```
 {
     "NAME":"Proiect IP"
 }
