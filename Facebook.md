@@ -255,6 +255,40 @@ Returns the text in a given post
 }
 ```
 
+## 12. Get User Name
+Returns the name of a given user
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbId - ID in our database of the user
+2. do="getUserName"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getUserName&fbid=69420`
+
+**Return:** JSON like:
+{
+    "NAME":"Acesta nu este numele meu, in caz ca va intrebati"
+}
+
+## 13. Get Page Name
+Returns the name of a given page (that belongs to user)
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbId - ID in our database of the user (who has the page)
+2. do="getPageName"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPageName&fbid=69420`
+
+**Return:** JSON like:
+{
+    "NAME":"Proiect IP"
+}
+
 # Error handling
 
 In case any of the previous APIs fail, an JSON with the following format will be received
