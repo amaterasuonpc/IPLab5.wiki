@@ -268,10 +268,11 @@ Returns the name of a given user
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getUserName&fbid=69420`
 
 **Return:** JSON like:
+```
 {
     "NAME":"Acesta nu este numele meu, in caz ca va intrebati"
 }
-
+```
 ## 13. Get Page Name
 Returns the name of a given page (that belongs to user)
 
@@ -283,12 +284,12 @@ Returns the name of a given page (that belongs to user)
 2. do="getPageName"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPageName&fbid=69420`
-
+```
 **Return:** JSON like:
 {
     "NAME":"Proiect IP"
 }
-
+```
 # Error handling
 
 In case any of the previous APIs fail, an JSON with the following format will be received
