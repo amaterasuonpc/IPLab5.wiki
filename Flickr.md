@@ -166,7 +166,7 @@ Post text and attaches an image from a given url
 3. message - the message of the post
 4. do="PostImage"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=PostImage&message=Ce+maiestuos+arata.+This+is+the+car+I+want&userid=8453&url=https%3A%2F%2Fimages.wallpaperscraft.com%2Fimage%2Fvolvo_v40_volvo_headlights_134772_3840x2400.jpg&submit=PostImage`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=PostImage&image=https%3A%2F%2Fi.imgur.com%2FWqIK04l.jpg&message=blabla2&userid=8453&submit=PostImage`
 
 **Return:** JSON like:
 ```
