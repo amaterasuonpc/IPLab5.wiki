@@ -290,6 +290,66 @@ Returns the name of a given page (that belongs to user)
     "NAME":"Proiect IP"
 }
 ```
+
+## 14. Get Avarage Likes
+Returns the avarage likes of a given page (that belongs to user) for the last 25 posts.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbId - ID in our database of the user (who has the page)
+2. do="avgLikes"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgLikes&fbid=40222`
+
+**Return:** JSON like:
+```
+{
+    "LIKEAVG":0.12
+}
+```
+
+
+## 14. Get Avarage Comments
+Returns the avarage comments of a given page (that belongs to user) for the last 25 posts.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbId - ID in our database of the user (who has the page)
+2. do="avgComms"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgComms&fbid=40222`
+
+**Return:** JSON like:
+```
+{
+    "AVGCOMMS":0.32
+}
+```
+
+## 15. Get Avarage Shares
+Returns the avarage shares of a given page (that belongs to user) for the last 25 posts.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbId - ID in our database of the user (who has the page)
+2. do="avgShares"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgShares&fbid=40222`
+
+**Return:** JSON like:
+```
+{
+    "AVGSHARES":0.2
+}
+```
+
+
 # Error handling
 
 In case any of the previous APIs fail, an JSON with the following format will be received
