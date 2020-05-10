@@ -2,6 +2,8 @@ Hello world!
 
 **General endpoint:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php`
 
+!!Regarding Tokens-If you send an invalid token you will receive HTTP ERROR 500//The page will stop working
+
 ## 1. Login
 
 Will get the access tokens and pages for user, will store it in the database and will return to the redirect.
@@ -11,6 +13,7 @@ Will get the access tokens and pages for user, will store it in the database and
 
 **Parameters**:
 1. userId - ID of the new registered user !Atentie la case
+1.1. token - JWT-type token that contains an user_id. ! se poate folosi userId sau token dar nu impreuna
 2. redirect - url to redirect after saving tokens to database
 3. do="login"
 
@@ -26,6 +29,7 @@ Returns IDs of all user's posts
 
 **Parameters**:
 1. userid - ID in our database of the user
+1.1. token - JWT-type token that contains an user_id.
 2. do="getPhotosArray"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getPhotosArray&userid=69420`
@@ -47,6 +51,7 @@ Searches in all posts of the user and returns the ID of the post with the most f
 
 **Parameters**:
 1. userid - ID in our database of the user
+1.1. token - JWT-type token that contains an user_id.
 2. do="getBestPost"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getBestPost&userid=69420`
@@ -66,6 +71,7 @@ Returns the username of the userid
 
 **Parameters**:
 1. userid - ID in our database of the user
+1.1. token - JWT-type token that contains an user_id.
 2. do="getAccountName"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAccountName&userid=69420`
@@ -87,6 +93,7 @@ Returns all the comments for a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. userid - ID in our database of the user
+2.1. token - JWT-type token that contains an user_id.
 3. do="getComments"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getComments&postId=49765475798&userid=69420`
@@ -119,6 +126,7 @@ Returns the number of faves for a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. userid - ID in our database of the user
+2.1. token - JWT-type token that contains an user_id.
 3. do="getFaveCount"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getFaveCount&postId=49765475798&userid=69420`
@@ -140,6 +148,7 @@ Returns the last 3 comments from a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. userid - ID in our database of the user
+2.1. token - JWT-type token that contains an user_id.
 3. do="last3comments"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=last3comments&postId=49765475798&userid=69420`
@@ -162,6 +171,7 @@ Post text and attaches an image from a given url
 
 **Parameters**:
 1. userid - ID in our database of the user
+1.1. token - JWT-type token that contains an user_id.
 2. image - the url of the photo
 3. message - the message of the post
 4. do="PostImage"
