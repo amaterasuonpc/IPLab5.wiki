@@ -13,9 +13,9 @@ Will get the access tokens and pages for user, will store it in the database and
 
 **Parameters**:
 1. userId - ID of the new registered user !Atentie la case
- token - JWT-type token that contains an user_id. ! se poate folosi userId sau token dar nu impreuna
-2. redirect - url to redirect after saving tokens to database
-3. do="login"
+2. token - JWT-type token that contains an user_id. ! se poate folosi userId sau token dar nu impreuna
+3. redirect - url to redirect after saving tokens to database
+4. do="login"
 
 **Return:**
 None
