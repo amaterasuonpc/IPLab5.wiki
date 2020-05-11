@@ -4,6 +4,8 @@
 
 ##Support for jwt. You can now send requests using jwt token instead of fbid. Example: "https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgComms&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM"
 
+**Instead of using userId/fbid you can just pass a token like the example above^**
+
 ## 1. Login
 
 Will get the access tokens and pages for user, will store it in the database and will return to the redirect.
