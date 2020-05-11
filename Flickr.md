@@ -185,6 +185,61 @@ Post text and attaches an image from a given url
     "POST_ID": "112510383726603_127510862226555"
 }
 ```
+
+## 9. The most encountered tag in user's posts.
+Returns the number of faves for a given post.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
+3. do="getMostCommonTag"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getMostCommonTag&userid=&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
+
+**Return:** JSON like:
+```
+{"MOSTCOMMONTAG":"DPZFlickr","APPEARANCES":4}
+```
+
+## 9. The average number of faves
+Returns the average number of faves that an user gained, also the total faves a user has received.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
+3. do="getAverageFaves"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageFaves&userid=&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
+
+**Return:** JSON like:
+```
+{"AVERAGEFAVES":1.4,"TOTAL":7}
+```
+
+## 10. The average number of comments
+Returns the average number of comments that an user has gained, also the total comments a user has received.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
+3. do="getAverageComments"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageComments&u&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
+
+**Return:** JSON like:
+```
+{"AVERAGEFAVES":1.4,"TOTAL":7}
+```
+
 # Error handling
 
 There shall be no errors. But if there are, they are returned in a JSON like:
