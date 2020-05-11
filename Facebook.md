@@ -351,6 +351,70 @@ Returns the avarage shares of a given page (that belongs to user) for the last 2
 }
 ```
 
+## 14. Get Average Likes in interval
+Returns the average likes of a given page (that belongs to user) in the interval.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbId - ID in our database of the user (who has the page)
+2. do="avgLikesTime"
+3. begin - unix timestamp for interval beginning
+3. end - unix timestamp for interval ending
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgLikesTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
+
+**Return:** JSON like:
+```
+{
+    "LIKEAVG":0.12
+}
+```
+
+
+## 14. Get Average Comments in interval
+Returns the average comments of a given page (that belongs to user) in the given interval.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbId - ID in our database of the user (who has the page)
+2. do="avgCommsTime"
+3. begin - unix timestamp for interval beginning
+3. end - unix timestamp for interval ending
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgCommsTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
+
+**Return:** JSON like:
+```
+{
+    "AVGCOMMS":0.32
+}
+```
+
+## 15. Get Average Shares in interval
+Returns the average shares of a given page (that belongs to user) in the given interval.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. jwt - you know...
+2. do="avgSharesTime"
+3. begin - unix timestamp for interval beginning
+3. end - unix timestamp for interval ending
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgSharesTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
+
+**Return:** JSON like:
+```
+{
+    "AVGSHARES":0.2
+}
+```
+
 
 # Error handling
 
