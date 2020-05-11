@@ -15,8 +15,9 @@ Will get the access tokens and pages for user, will store it in the database and
 
 **Parameters**:
 1. userId - ID of the new registered user
-2. redirect - url to redirect after saving tokens to database
-3. do="login"
+2. jwt - token that replaces userId
+3. redirect - url to redirect after saving tokens to database
+4. do="login"
 
 **Return:**
 None
@@ -32,8 +33,9 @@ Returns all the comments for a given post.
 
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
-2. fbid- ID in our database of the user
-3. do="getComments"
+2. fbid - ID in our database of the user
+3. jwt - token that replaces fbid
+4. do="getComments"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getComments&postId=112510383726603_127510862226555&fbid=69420`
 
@@ -61,7 +63,8 @@ Returns the number of likes for a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. fbId - ID in our database of the user
-3. do="getLikeCount"
+3. jwt - token that replaces fbid
+4. do="getLikeCount"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getLikeCount&postId=112510383726603_127510862226555&fbid=69420`
 
@@ -82,7 +85,8 @@ Returns the last 3 comments from a given post.
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
 2. fbid- ID in our database of the user
-3. do="last3comments"
+3. jwt - token that replaces fbid
+4. do="last3comments"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=last3comments&postId=112510383726603_119708059673502&fbid=69420`
 
@@ -115,7 +119,8 @@ Returns a list of all pages monitored by user. Because facebook does not allow p
 
 **Parameters**:
 1. fbid - ID in our database of the user
-2. do="getPages"
+2. jwt - token that replaces fbid
+3. do="getPages"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPages&fbid=69420`
 
@@ -136,7 +141,8 @@ Returns all posts IDs of the user on the first page (returned by getPages).
 
 **Parameters**:
 1. fbid - ID in our database of the user
-2. do="getPostsArray"
+2. jwt - token that replaces fbid
+3. do="getPostsArray"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPostsArray&fbid=69420`
 
@@ -158,7 +164,8 @@ Searches in all posts of the user on the first page (returned by getPages) and r
 
 **Parameters**:
 1. fbid - ID in our database of the user
-2. do="getBestPost"
+2. jwt - token that replaces fbid
+3. do="getBestPost"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getBestPost&fbid=69420`
 
@@ -180,9 +187,10 @@ Post a message and attaches a url. (adds a thumbnail of the website in URL)
 
 **Parameters**:
 1. fbid - ID in our database of the user
-2. url - the url to be attached
-3. message - the message of the post
-4. do="PostUrl"
+2. jwt - token that replaces fbid
+3. url - the url to be attached
+4. message - the message of the post
+5. do="PostUrl"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostUrl&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DtHi-JeRSEMo&mesaj=This+sounds+a+lot+like+I%27m+blue&fbid=69420&submit=Url`
 
@@ -202,9 +210,10 @@ Post text and attaches an image from a given url
 
 **Parameters**:
 1. fbid - ID in our database of the user
-2. image - the url of the photo
-3. message - the message of the post
-4. do="PostImage"
+2. jwt - token that replaces fbid
+3. image - the url of the photo
+4. message - the message of the post
+5. do="PostImage"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostImage&image=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2Fgeeksforgeeks-6-1.png&mesaj=test+test+test+test&fbid=69420&submit=Image`
 
@@ -225,8 +234,9 @@ Posts text
 
 **Parameters**:
 1. fbid - ID in our database of the user
-2. messenger - the message of the post
-3. do="PostMessage"
+2. jwt - token that replaces fbid
+3. messenger - the message of the post
+4. do="PostMessage"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostMessage&messenger=Proba+1%2C+2%2C+3%2C+4%2C+5%2C+6&fbid=69420&submit=Message`
 
@@ -247,8 +257,9 @@ Returns the text in a given post
 
 **Parameters**:
 1. postId - the ID of the post, can be get by using getPosts
-2. fbId - ID in our database of the user
-3. do="getText"
+2. jwt - token that replaces fbid
+3. fbId - ID in our database of the user
+4. do="getText"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getText&postId=112510383726603_127510862226555&fbid=69420`
 
@@ -267,7 +278,8 @@ Returns the name of a given user
 
 **Parameters**:
 1. fbId - ID in our database of the user
-2. do="getUserName"
+2. jwt - token that replaces fbid
+3. do="getUserName"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getUserName&fbid=69420`
 
@@ -285,7 +297,8 @@ Returns the name of a given page (that belongs to user)
 
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
-2. do="getPageName"
+2. jwt - token that replaces fbid
+3. do="getPageName"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPageName&fbid=69420`
 **Return:** JSON like:
@@ -303,7 +316,8 @@ Returns the avarage likes of a given page (that belongs to user) for the last 25
 
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
-2. do="avgLikes"
+2. jwt - token that replaces fbid
+3. do="avgLikes"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgLikes&fbid=40222`
 
@@ -323,7 +337,8 @@ Returns the avarage comments of a given page (that belongs to user) for the last
 
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
-2. do="avgComms"
+2. jwt - token that replaces fbid
+3. do="avgComms"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgComms&fbid=40222`
 
@@ -342,7 +357,8 @@ Returns the avarage shares of a given page (that belongs to user) for the last 2
 
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
-2. do="avgShares"
+2. jwt - token that replaces fbid
+3. do="avgShares"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgShares&fbid=40222`
 
@@ -361,9 +377,10 @@ Returns the average likes of a given page (that belongs to user) in the interval
 
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
-2. do="avgLikesTime"
+2. jwt - token that replaces fbid
 3. begin - unix timestamp for interval beginning
-3. end - unix timestamp for interval ending
+4. end - unix timestamp for interval ending
+5. do="avgLikesTime"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgLikesTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
 
@@ -383,9 +400,10 @@ Returns the average comments of a given page (that belongs to user) in the given
 
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
-2. do="avgCommsTime"
+2. jwt - token that replaces fbid
 3. begin - unix timestamp for interval beginning
-3. end - unix timestamp for interval ending
+4. end - unix timestamp for interval ending
+5. do="avgCommsTime"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgCommsTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
 
@@ -425,8 +443,9 @@ Returns the number of shares of a certain post
 
 **Parameters**:
 1. fbid - ID in our database of the user (who has the page)
-2. postId - the ID of the post you want to discover the number of shares
-3. do="getNumberShares"
+2. jwt - token that replaces fbid
+3. postId - the ID of the post you want to discover the number of shares
+4. do="getNumberShares"
 
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getNumberShares&postId=112510383726603_133321141645527&fbid=69420`
@@ -446,7 +465,8 @@ Returns the post that has the most shares
 
 **Parameters**:
 1. fbid- ID in our database of the user (who has the page)
-2. do="MostShared"
+2. jwt - token that replaces fbid
+3. do="MostShared"
 
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=MostShared&fbid=69420`
@@ -477,6 +497,7 @@ Returns the most encountered hashtag in user posts
 
 **Parameters**:
 1. fbid - ID in our database of the user (who has the page)
+2. jwt - token that replaces fbid
 3. do="NumberOfHashTags"
 
 
