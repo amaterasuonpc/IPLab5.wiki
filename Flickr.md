@@ -197,7 +197,7 @@ Returns the number of faves for a given post.
 2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
 3. do="getMostCommonTag"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getMostCommonTag&userid=&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getMostCommonTag&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
 
 **Return:** JSON like:
 ```
@@ -215,7 +215,7 @@ Returns the average number of faves that an user gained, also the total faves a 
 2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
 3. do="getAverageFaves"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageFaves&userid=&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageFaves&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
 
 **Return:** JSON like:
 ```
@@ -233,11 +233,11 @@ Returns the average number of comments that an user has gained, also the total c
 2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
 3. do="getAverageComments"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageComments&u&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageComments&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3NCwiaWF0IjoxNTg5MjM4NTY2LjMxNDMyNH0.ojjVzUcZdS6iaR8qlOkNnNovznx2C8C7DoYmU3dzU3s`
 
 **Return:** JSON like:
 ```
-{"AVERAGEFAVES":1.4,"TOTAL":7}
+{"AVERAGECOMMENTS":0.8,"TOTAL":4}
 ```
 
 # Error handling
