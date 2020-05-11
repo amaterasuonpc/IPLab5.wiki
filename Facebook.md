@@ -415,6 +415,78 @@ Returns the average shares of a given page (that belongs to user) in the given i
 }
 ```
 
+## 16. Get number of shares
+Returns the number of shares of a certain post
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbid - ID in our database of the user (who has the page)
+2. postId - the ID of the post you want to discover the number of shares
+3. do="getNumberShares"
+
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getNumberShares&postId=112510383726603_133321141645527&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "COUNT":2
+}
+```
+
+## 17. Get the most shared post
+Returns the post that has the most shares
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbid- ID in our database of the user (who has the page)
+2. do="MostShared"
+
+
+**Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=MostShared&fbid=69420`
+
+**Return:** JSON like:
+
+In case the account doesn't have posts with shares:
+
+```
+{
+    "mostShared": 0
+}
+```
+
+In case the account has posts with shares:
+
+```
+{
+    "mostShared": "112510383726603_133321141645527"
+}
+```
+
+## 18. The most encountered hashtag in user posts
+Returns the most encountered hashtag in user posts
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbid - ID in our database of the user (who has the page)
+3. do="NumberOfHashTags"
+
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=NumberOfHashTags&fbid=69420`
+
+**Return:** JSON like:
+```
+{
+    "popularHashTag":"#camioane3"
+}
+```
+
 
 # Error handling
 
