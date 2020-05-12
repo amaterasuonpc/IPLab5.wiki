@@ -176,7 +176,7 @@ Post text and attaches an image from a given url
 4. message - the message of the post
 5. do="PostImage"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=PostImage&image=https%3A%2F%2Fi.imgur.com%2FWqIK04l.jpg&message=blabla2&userid=8453&submit=PostImage`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=PostImage&image=https%3A%2F%2Fi.imgur.com%2FWqIK04l.jpg&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxMTksImlhdCI6MTU4OTI5NjM3NS41MTczMTZ9.4PBt1dslIP2elh_Bg0S9EglipbJ0ulUvYdtuMZql1d8&message=blabla2&userid=8453&submit=PostImage`
 
 **Return:** JSON like:
 ```
@@ -185,7 +185,37 @@ Post text and attaches an image from a given url
     "POST_ID": "112510383726603_127510862226555"
 }
 ```
+## 8.1 Post multiple images
 
+Post text and attaches an image from a given url
+
+**Method**: `GET`
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
+3. image - the urls of the photos separated by commas
+4. message - the message of the posts
+5. do="PostImage"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=PostImage&image=https%3A%2F%2Fi.imgur.com%2FWqIK04l.jpg,https%3A%2F%2Fi.imgur.com%2FWqIK04l.jpg&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxMTksImlhdCI6MTU4OTI5NjM3NS41MTczMTZ9.4PBt1dslIP2elh_Bg0S9EglipbJ0ulUvYdtuMZql1d8&message=blabla2&userid=8453&submit=PostImage`
+
+**Return:** JSON like:
+```
+{
+    "MESSAGE": "Success",
+    "POST_ID0":"49886944776"
+    "POST_ID1":"49886944916"
+
+}
+
+On failure:
+{
+     "MESSAGE":"FAILURE",
+     "ERROR":"BAD URL 0"
+}
+The first bad url is mentioned and the posting will stop.
+```
 ## 9. The most encountered tag in user's posts.
 Returns the number of faves for a given post.
 
