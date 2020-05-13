@@ -142,7 +142,8 @@ Returns all posts IDs of the user on the first page (returned by getPages).
 **Parameters**:
 1. fbid - ID in our database of the user
 2. jwt - token that replaces fbid
-3. do="getPostsArray"
+3. paginaId - the page that contains the requested informations, if not present will take the first available one.
+4. do="getPostsArray"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPostsArray&fbid=69420`
 
@@ -165,7 +166,8 @@ Searches in all posts of the user on the first page (returned by getPages) and r
 **Parameters**:
 1. fbid - ID in our database of the user
 2. jwt - token that replaces fbid
-3. do="getBestPost"
+3. paginaId - the page that contains the requested informations, if not present will take the first available one.
+4. do="getBestPost"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getBestPost&fbid=69420`
 
@@ -190,7 +192,8 @@ Post a message and attaches a url. (adds a thumbnail of the website in URL)
 2. jwt - token that replaces fbid
 3. url - the url to be attached
 4. message - the message of the post
-5. do="PostUrl"
+5. paginaId - the page we will post on, if not present will take the first available one.
+6. do="PostUrl"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostUrl&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DtHi-JeRSEMo&mesaj=This+sounds+a+lot+like+I%27m+blue&fbid=69420&submit=Url`
 
@@ -213,7 +216,8 @@ Post text and attaches an image from a given url
 2. jwt - token that replaces fbid
 3. image - the url of the photo
 4. message - the message of the post
-5. do="PostImage"
+5. paginaId - the page we will post on, if not present will take the first available one.
+6. do="PostImage"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostImage&image=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2Fgeeksforgeeks-6-1.png&mesaj=test+test+test+test&fbid=69420&submit=Image`
 
@@ -236,6 +240,7 @@ Posts text
 1. fbid - ID in our database of the user
 2. jwt - token that replaces fbid
 3. messenger - the message of the post
+4. paginaId - the page we will post on, if not present will take the first available one.
 4. do="PostMessage"
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=PostMessage&messenger=Proba+1%2C+2%2C+3%2C+4%2C+5%2C+6&fbid=69420&submit=Message`
@@ -298,9 +303,10 @@ Returns the name of a given page (that belongs to user)
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
 2. jwt - token that replaces fbid
-3. do="getPageName"
+3. paginaID - the page that you want to find the name of, if not present will take the first available one.
+4. do="getPageName"
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPageName&fbid=69420`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=getPageName&fbid=69420&paginaId=106690707715903`
 **Return:** JSON like:
 ```
 {
@@ -338,7 +344,8 @@ Returns the avarage comments of a given page (that belongs to user) for the last
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
 2. jwt - token that replaces fbid
-3. do="avgComms"
+3. paginaId - the page that contains the requested informations, if not present will take the first available one.
+4. do="avgComms"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgComms&fbid=40222`
 
@@ -358,7 +365,8 @@ Returns the avarage shares of a given page (that belongs to user) for the last 2
 **Parameters**:
 1. fbId - ID in our database of the user (who has the page)
 2. jwt - token that replaces fbid
-3. do="avgShares"
+3. paginaId - the page that contains the requested informations, if not present will take the first available one.
+4. do="avgShares"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgShares&fbid=40222`
 
@@ -380,7 +388,8 @@ Returns the average likes of a given page (that belongs to user) in the interval
 2. jwt - token that replaces fbid
 3. begin - unix timestamp for interval beginning
 4. end - unix timestamp for interval ending
-5. do="avgLikesTime"
+5. paginaId - the page that contains the requested informations, if not present will take the first available one.
+6. do="avgLikesTime"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgLikesTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
 
@@ -403,7 +412,8 @@ Returns the average comments of a given page (that belongs to user) in the given
 2. jwt - token that replaces fbid
 3. begin - unix timestamp for interval beginning
 4. end - unix timestamp for interval ending
-5. do="avgCommsTime"
+5. paginaId - the page that contains the requested informations, if not present will take the first available one.
+6. do="avgCommsTime"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgCommsTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
 
@@ -424,7 +434,9 @@ Returns the average shares of a given page (that belongs to user) in the given i
 1. jwt - you know...
 2. do="avgSharesTime"
 3. begin - unix timestamp for interval beginning
-3. end - unix timestamp for interval ending
+4. end - unix timestamp for interval ending
+5. paginaId - the page that contains the requested informations, if not present will take the first available one.
+6. do="avgSharesTime"
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=avgSharesTime&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0MDIyMn0.gkyKEq8EdNVTzP0gki8UtNZmZSN-ioF6lTOaMeTWZfM&begin=1&end=1589209508`
 
@@ -466,7 +478,8 @@ Returns the post that has the most shares
 **Parameters**:
 1. fbid- ID in our database of the user (who has the page)
 2. jwt - token that replaces fbid
-3. do="MostShared"
+3. paginaId - the page that contains the requested informations, if not present will take the first available one.
+4. do="MostShared"
 
 
 **Example:** `http://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=MostShared&fbid=69420`
@@ -498,7 +511,8 @@ Returns the most encountered hashtag in user posts
 **Parameters**:
 1. fbid - ID in our database of the user (who has the page)
 2. jwt - token that replaces fbid
-3. do="NumberOfHashTags"
+3. paginaId - the page that contains the requested informations, if not present will take the first available one.
+4. do="NumberOfHashTags"
 
 
 **Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=NumberOfHashTags&fbid=69420`
@@ -521,7 +535,8 @@ Posts multiple photos at once, creating a short album
 1. fbid - ID in our database of the user (who has the page)
 2. jwt - token that replaces fbid
 3. image - url-urile imaginilor separate prin '+'
-4. do="MultipleImage"
+4. paginaId - the page that contains the requested informations, if not present will take the first available one.
+5. do="MultipleImage"
 
 
 
