@@ -510,6 +510,28 @@ Returns the most encountered hashtag in user posts
 }
 ```
 
+## 19. Multiple photo-post
+
+Posts multiple photos at once, creating a short album
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. fbid - ID in our database of the user (who has the page)
+2. jwt - token that replaces fbid
+3. image - url-urile imaginilor separate prin '+'
+4. do="MultipleImage"
+
+
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=MultipleImage&image=https%3A%2F%2Fwww.ecopetit.cat%2Fwpic%2Fmpic%2F20-200585_blue-eyes-hd.jpg%2Bhttps%3A%2F%2Fwww.imgbase.info%2Fimages%2Fsafe-wallpapers%2Fdigital_art%2Fphoto_manipulation%2F29255_photo_manipulation_colorful_eye.jpg&mesaj=gagasfa&fbid=69420&paginaId=112510383726603&submit=MultipleImage`
+
+**Return:** JSON like:
+```
+{"MESSAGE":"Success","POST_ID":"112510383726603_137312947913013"}
+```
+
 
 # Error handling
 
