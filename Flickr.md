@@ -270,6 +270,48 @@ Returns the average number of comments that an user has gained, also the total c
 {"AVERAGECOMMENTS":0.8,"TOTAL":4}
 ```
 
+
+## 11. The average number of faves in given time-interval
+Returns the average number of faves that an user gained, also the total faves a user has received in given time-interval
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
+3. timestamp1 - begin time interval
+4. timestamp2 - end time interval
+5. do="getAverageFavesBetween"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageFavesBetween&userid=8453&timestamp1=1548979200&timestamp2=1589407205`
+
+**Return:** JSON like:
+```
+{"AVERAGEFAVES":0.5,"TOTAL":5}
+```
+
+## 12. The average number of comments in given time-interval
+Returns the average number of comments that an user has gained, also the total comments a user has received in given interval.
+
+**Method**: `GET`
+
+
+**Parameters**:
+1. userid - ID in our database of the user
+2. token - JWT-type token that contains an user_id.! se poate folosi userid sau token dar nu impreuna
+3. timestamp1 - begin time interval
+4. timestamp2 - end time interval
+5. do="getAverageCommentsBetween"
+
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/DPZ/REST.php?do=getAverageCommentsBetween&userid=8453&timestamp1=1548979200&timestamp2=1589407205`
+
+**Return:** JSON like:
+```
+{"AVERAGEFAVES":0.5,"TOTAL":5}
+```
+
+
 # Error handling
 
 There shall be no errors. But if there are, they are returned in a JSON like:
