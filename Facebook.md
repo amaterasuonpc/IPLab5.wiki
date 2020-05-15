@@ -512,10 +512,10 @@ Returns the most encountered hashtag in user posts
 1. fbid - ID in our database of the user (who has the page)
 2. jwt - token that replaces fbid
 3. paginaId - the page that contains the requested informations, if not present will take the first available one.
-4. do="NumberOfHashTags"
+4. do="MostTagged"
 
 
-**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=NumberOfHashTags&fbid=69420`
+**Example:** `https://web-rfnl5hmkocvsi.azurewebsites.net/FBFINAL/REST.php?do=MostTagged&fbid=69420`
 
 **Return:** JSON like:
 ```
