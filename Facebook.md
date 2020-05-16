@@ -335,7 +335,7 @@ Returns the avarage likes of a given page (that belongs to user) for the last 25
 ```
 
 
-## 14. Get Avarage Comments
+## 15. Get Avarage Comments
 Returns the avarage comments of a given page (that belongs to user) for the last 25 posts.
 
 **Method**: `GET`
@@ -356,7 +356,7 @@ Returns the avarage comments of a given page (that belongs to user) for the last
 }
 ```
 
-## 15. Get Avarage Shares
+## 16. Get Avarage Shares
 Returns the avarage shares of a given page (that belongs to user) for the last 25 posts.
 
 **Method**: `GET`
@@ -377,7 +377,7 @@ Returns the avarage shares of a given page (that belongs to user) for the last 2
 }
 ```
 
-## 14. Get Average Likes in interval
+## 17. Get Average Likes in interval
 Returns the average likes of a given page (that belongs to user) in the interval.
 
 **Method**: `GET`
@@ -401,7 +401,7 @@ Returns the average likes of a given page (that belongs to user) in the interval
 ```
 
 
-## 14. Get Average Comments in interval
+## 18. Get Average Comments in interval
 Returns the average comments of a given page (that belongs to user) in the given interval.
 
 **Method**: `GET`
@@ -424,7 +424,7 @@ Returns the average comments of a given page (that belongs to user) in the given
 }
 ```
 
-## 15. Get Average Shares in interval
+## 19. Get Average Shares in interval
 Returns the average shares of a given page (that belongs to user) in the given interval.
 
 **Method**: `GET`
@@ -447,7 +447,7 @@ Returns the average shares of a given page (that belongs to user) in the given i
 }
 ```
 
-## 16. Get number of shares
+## 20. Get number of shares
 Returns the number of shares of a certain post
 
 **Method**: `GET`
@@ -469,7 +469,7 @@ Returns the number of shares of a certain post
 }
 ```
 
-## 17. Get the most shared post
+## 21. Get the most shared post
 Returns the post that has the most shares
 
 **Method**: `GET`
@@ -502,7 +502,7 @@ In case the account has posts with shares:
 }
 ```
 
-## 18. The most encountered hashtag in user posts
+## 22. The most encountered hashtag in user posts
 Returns the most encountered hashtag in user posts
 
 **Method**: `GET`
@@ -524,7 +524,7 @@ Returns the most encountered hashtag in user posts
 }
 ```
 
-## 19. Multiple photo-post
+## 23. Multiple photo-post
 
 Posts multiple photos at once, creating a short album
 
